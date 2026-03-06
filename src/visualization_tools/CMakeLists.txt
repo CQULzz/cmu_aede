@@ -47,6 +47,7 @@ ament_python_install_package(${PROJECT_NAME})
 
 install(PROGRAMS
   scripts/realTimePlot.py
+  scripts/gleam_policy_bridge.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
